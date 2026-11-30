@@ -118,4 +118,116 @@ The FIP and its implementation are treated separately. If the implementation is 
 
 ## 7. FIP-0124: Removal of the Built-in Payment Channel Actor
 
-### Proposal
+### Proposal Overview
+
+FIP-0124 follows the Payment Channel Actor discussion from Core Devs 95.
+
+There are approximately 5,600 payment channel actors on-chain that have been unchanged for two years and together hold about 142 FIL. FIP-0124 removes the actor from the exec allow list.
+
+### Current Status
+
+FIP-0124 has been drafted but is not yet merged. It needs another FIP editor review, at least for formatting.
+
+### Discussion
+
+- The change is small in scope and could be included, but it is considered a nice-to-have from the implementers' perspective.
+- A mild philosophical concern was raised about sweeping the small amount of FIL held in these actors, although governance can be flexible.
+- The FIP discussion has previously addressed an objection that moving user funds amounts to surgery on user state.
+
+### Decision
+
+FIP-0124 will be held and will not be pushed to Last Call at this time.
+
+Participants can raise flags if it becomes more important before the cutoff.
+
+## 8. Other Candidates
+
+### Drop-slate
+
+This item is not expected to make NV30. It was likely out of scope from the start, and no draft FIP has been submitted.
+
+### Decision
+
+Drop-slate is expected to be deferred.
+
+## 9. NV30 Network Upgrade Planning
+
+### Scope Process
+
+NV30 scope was defined at the previous meeting. This meeting served as a formality to ensure the in-scope FIPs reach Last Call.
+
+Any in-scope FIP that has successfully completed review by the December 11 cutoff will be included. Items that are not ready by then will be deferred.
+
+### Preliminary Timeline
+
+FilOz has committed to the following timeline:
+
+| Milestone                    | Target date                    |
+| ---------------------------- | ------------------------------ |
+| FIPs must reach Last Call    | Friday, November 27, 2026      |
+| Scope cutoff / code freeze   | December 11, 2026              |
+| Lotus Calibnet release       | Around December 13, 2026       |
+| Calibnet upgrade             | Around January 4, 2027         |
+| Final release                | Week following Calibnet        |
+| Mainnet upgrade              | End of January 2027            |
+
+The key constraint is avoiding Chinese New Year, which drives the push to ship FIP-0119 in January.
+
+Most remaining flexibility in the schedule is after the holidays. FilOz will confirm its commitments, or any needed adjustments, at the next Filecoin Implementers call.
+
+### Calibnet Scheduling Considerations
+
+- The Calibnet upgrade date should be coordinated with the major Calibnet storage providers to ensure all of them are available to upgrade.
+- This had already been flagged with the Zombax team: an early-January date means two weeks of holiday silence followed immediately by an upgrade.
+- Moving the Calibnet upgrade earlier was suggested, with December 20 as the earliest realistic date. It was noted that work could be executed up to around December 18.
+- A caution was raised against scheduling risky upgrades immediately before the holidays. The Watermelon upgrade was cited as precedent: shortly after its Calibnet upgrade, the network began losing power and needed two coordinated follow-up upgrades. Internally it was nicknamed the "Rotten Melon."
+- If the schedule needs compressing, roughly one month between the Calibnet and mainnet upgrades should be sufficient. The priority is making sure participants are available at the start of January to upgrade.
+
+### Decision
+
+The preliminary timeline stands, pending confirmation at the next Implementers call.
+
+There was agreement that no risky upgrades should be scheduled immediately before the holidays. The question of moving Calibnet earlier will be raised with implementers before the next call.
+
+## 10. Decisions and Outcomes
+
+1. FIP-0119 is Accepted and in scope for NV30.
+2. FIP-0121 remains in Last Call, ending the first week of December, and is in scope for NV30. F081 has been added to the removal list.
+3. FIP-0122 remains in Last Call, ending the first week of December. It is in scope for NV30 but may be dropped if implementation is not ready.
+4. FIP-0123 will be moved to Last Call. NV30 inclusion depends on implementation and review by the December 11 cutoff.
+5. FIP-0124 will be held and not moved to Last Call at this time.
+6. Drop-slate is expected to be deferred, with no draft FIP submitted.
+7. FIPs that miss the cutoff will be deferred from NV30 but continue through the governance process.
+8. The scope cutoff for NV30 is December 11, 2026.
+9. The preliminary timeline targets a Calibnet upgrade around January 4, 2027, and a mainnet upgrade by the end of January 2027, ahead of Chinese New Year.
+10. No risky network upgrades will be scheduled immediately before the holidays.
+11. Final timeline commitments will be confirmed at the next Filecoin Implementers call.
+
+## 11. Action Items
+
+| Action                                                                                    | Owner                     | Status      |
+| ----------------------------------------------------------------------------------------- | ------------------------- | ----------- |
+| Add F081 removal to the FIP-0121 notes                                                    | Core Devs host            | Pending     |
+| Open a PR moving FIP-0123 to Last Call                                                    | Core Devs host            | Pending     |
+| Confirm with FilOz the priority of FIP-0123 for NV30                                      | Core Devs host / FilOz    | Pending     |
+| Complete and review FIP-0123 implementation, or defer from NV30                           | FilOz / Implementers      | Pending     |
+| Complete FIP-0122 implementation before the cutoff                                        | FilOz                     | In progress |
+| Review the FIP-0119 Forest implementation                                                 | Implementers              | Pending     |
+| Complete a second FIP editor review of FIP-0124                                           | FIP editors               | Pending     |
+| Raise moving the Calibnet upgrade earlier with implementers before the next call          | Core Devs host            | Pending     |
+| Coordinate Calibnet upgrade availability with the major Calibnet storage providers        | Core Devs host / Zombax   | Pending     |
+| Confirm NV30 timeline commitments or adjustments                                          | FilOz                     | Pending     |
+
+## 12. Next Meeting and Community Participation
+
+The next Filecoin Implementers call is expected next week, following its biweekly cadence. It will be used to confirm FilOz's timeline commitments and any adjustments.
+
+Core Devs meetings will continue on their monthly cadence.
+
+Community members and implementers are encouraged to contribute to the public planning discussion:
+
+[NV30 Network Upgrade Planning — GitHub](https://github.com/filecoin-project/core-devs/discussions/221)
+
+The priority before the next Core Devs meeting is landing in-scope FIPs by the December 11 cutoff and confirming the Calibnet upgrade schedule.
+
+Prepared from the November 25, 2026 meeting transcript, following the Core Devs 95 minutes format. Pending items reflect discussion follow-ups, not formally assigned commitments unless stated during the meeting.
