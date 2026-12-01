@@ -54,6 +54,7 @@ Core Devs provide a central pillar of technical expertise to the broader Filecoi
 93  | Wednesday, August 5, 2026  | [agenda](https://github.com/filecoin-project/core-devs/issues/223) | [notes](https://github.com/filecoin-project/core-devs/blob/master/Core%20Dev%20Meetings/Meeting%200093.md)) | [meeting](https://youtu.be/dogDmwEpCho)
 94  | Wednesday, August 26, 2026  | [agenda](https://github.com/filecoin-project/core-devs/issues/225) | [notes](https://github.com/filecoin-project/core-devs/blob/master/Core%20Dev%20Meetings/Meeting%200094.md)) | [meeting](https://youtu.be/it1ft03pI4A?si=60JbSPORPuuDPBRy)
 95  | Wednesday, October 28, 2026  | [agenda](https://github.com/filecoin-project/core-devs/issues/229) | [notes](https://github.com/filecoin-project/core-devs/blob/master/Core%20Dev%20Meetings/Meeting%200095.md)) | [meeting](https://youtu.be/mS7vNktSWNI?si=93tuMo-DiAhwcWSO)
+96  | Wednesday, November 25, 2026  | [agenda](https://github.com/filecoin-project/core-devs/issues/230) | [notes](https://github.com/filecoin-project/core-devs/blob/master/Core%20Dev%20Meetings/Meeting%200096.md) | [meeting](https://youtu.be/O5J1s8mqrTU?si=8GI7cAFyP6QvYtX)
 
 A full record of all meeting notes can be found [HERE](https://github.com/filecoin-project/core-devs/tree/master/Core%20Dev%20Meetings). 
 
